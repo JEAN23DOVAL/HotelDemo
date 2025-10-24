@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hôtel Prestige Dschang - Confort et élégance au Cameroun</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- CSS global -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- JS global -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <!-- Logo (gauche) -->
+    <a href="index.html" class="logo" aria-label="Hôtel Prestige Dschang">
+      <span class="logo-mark">HP</span>
+      <span class="logo-text">Hôtel<strong>Prestige</strong></span>
+    </a>
+
+    <!-- Menu / CTA wrapper (droite) -->
+    <div class="nav-wrap">
+      <!-- Desktop nav -->
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#chambres">Chambres</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA visible desktop, hidden mobile -->
+      <a href="#reserver" class="btn btn-primary header-cta">Réserver</a>
+
+      <!-- Hamburger (mobile/tablette) -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger-box"><span class="hamburger-inner"></span></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav overlay (appears when hamburger clicked) -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <ul>
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#chambres">Chambres</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+<!-- ===== FIN HEADER ===== -->
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-title">Bienvenue à l’Hôtel Prestige Dschang</h1>
+    <p class="hero-subtitle">Confort, élégance et hospitalité au cœur de la ville universitaire.</p>
+    <div class="hero-buttons">
+      <a href="#reserver" class="btn btn-primary">Réserver maintenant</a>
+      <a href="#chambres" class="btn btn-secondary">Découvrir nos chambres</a>
+    </div>
+  </div>
+
+  <!-- Barre de recherche -->
+  <form class="booking-bar" id="booking-bar">
+    <div class="booking-field">
+      <label for="checkin">Arrivée</label>
+      <input type="date" id="checkin" name="checkin" required>
+    </div>
+
+    <div class="booking-field">
+      <label for="checkout">Départ</label>
+      <input type="date" id="checkout" name="checkout" required>
+    </div>
+
+    <div class="booking-field">
+      <label for="guests">Personnes</label>
+      <select id="guests" name="guests">
+        <option>1 adulte</option>
+        <option>2 adultes</option>
+        <option>3 adultes</option>
+        <option>Famille</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Chercher une chambre</button>
+  </form>
+</section>
+
+<section class="rooms" id="rooms">
+  <div class="container">
+    <h2 class="section-title">Nos Chambres</h2>
+    <p class="section-subtitle">
+      Découvrez nos chambres confortables et élégantes au cœur de Dschang. 
+      Chaque espace est pensé pour offrir une expérience unique et reposante.
+    </p>
+
+    <div class="rooms-grid">
+      <!-- Exemple de carte de chambre -->
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre1.jfif" alt="Chambre standard">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Standard</h3>
+          <p>Lit double · Salle de bain privée · Wi-Fi gratuit</p>
+          <span class="price">15 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <!-- Copie 9 cartes -->
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre2.jfif" alt="Chambre Deluxe">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Deluxe</h3>
+          <p>Lit Queen · TV écran plat · Vue sur jardin</p>
+          <span class="price">25 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/hero-hotel.jfif" alt="Suite Présidentielle">
+        </div>
+        <div class="room-content">
+          <h3>Suite Présidentielle</h3>
+          <p>2 lits King · Jacuzzi · Salon privé</p>
+          <span class="price">75 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre4.jpg" alt="Chambre Deluxe">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Deluxe</h3>
+          <p>Lit Queen · TV écran plat · Vue sur jardin</p>
+          <span class="price">25 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre5.jpg" alt="Suite Présidentielle">
+        </div>
+        <div class="room-content">
+          <h3>Suite Présidentielle</h3>
+          <p>2 lits King · Jacuzzi · Salon privé</p>
+          <span class="price">75 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre6.jpg" alt="Chambre Deluxe">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Deluxe</h3>
+          <p>Lit Queen · TV écran plat · Vue sur jardin</p>
+          <span class="price">25 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre7.jpg" alt="Suite Présidentielle">
+        </div>
+        <div class="room-content">
+          <h3>Suite Présidentielle</h3>
+          <p>2 lits King · Jacuzzi · Salon privé</p>
+          <span class="price">75 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+<div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre8.jpg" alt="Chambre standard">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Standard</h3>
+          <p>Lit double · Salle de bain privée · Wi-Fi gratuit</p>
+          <span class="price">15 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <!-- Copie 9 cartes -->
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre9.jpg" alt="Chambre Deluxe">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Deluxe</h3>
+          <p>Lit Queen · TV écran plat · Vue sur jardin</p>
+          <span class="price">25 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre10.jpg" alt="Suite Présidentielle">
+        </div>
+        <div class="room-content">
+          <h3>Suite Présidentielle</h3>
+          <p>2 lits King · Jacuzzi · Salon privé</p>
+          <span class="price">75 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+<div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre11.jpg" alt="Chambre standard">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Standard</h3>
+          <p>Lit double · Salle de bain privée · Wi-Fi gratuit</p>
+          <span class="price">15 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+      <!-- Copie 9 cartes -->
+      <div class="room-card">
+        <div class="room-img">
+          <img src="images/chambre12.jpg" alt="Chambre Deluxe">
+        </div>
+        <div class="room-content">
+          <h3>Chambre Deluxe</h3>
+          <p>Lit Queen · TV écran plat · Vue sur jardin</p>
+          <span class="price">25 000 FCFA / nuit</span>
+          <a href="#" class="btn">Réserver</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <h2 class="section-title">Nos Services</h2>
+    <p class="section-subtitle">
+      Nous mettons tout en œuvre pour rendre votre séjour à Dschang inoubliable. 
+      Découvrez les services que notre hôtel vous propose au quotidien.
+    </p>
+
+    <div class="services-grid">
+      <!-- Carte service -->
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="images/service1.jpg" alt="Restaurant gastronomique">
+        </div>
+        <h3>Restaurant & Bar</h3>
+        <p>Profitez de plats locaux et internationaux préparés par nos chefs, dans une ambiance conviviale avec vue sur la ville.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="images/service2.jpg" alt="Piscine">
+        </div>
+        <h3>Piscine extérieure</h3>
+        <p>Détendez-vous au bord de notre piscine avec service de rafraîchissement et vue sur les collines de Dschang.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="images/service3.jpg" alt="Salle de conférence">
+        </div>
+        <h3>Salle de conférence</h3>
+        <p>Organisez vos réunions ou séminaires dans un cadre calme, équipé en Wi-Fi et matériel de présentation moderne.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="images/service4.jpg" alt="Navette aéroport">
+        </div>
+        <h3>Navette & Transport</h3>
+        <p>Service de transport disponible vers l’aéroport ou le centre-ville. Sécurité et confort garantis.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="images/service5.jpg" alt="Wi-Fi et sécurité">
+        </div>
+        <h3>Wi-Fi & Sécurité</h3>
+        <p>Connexion haut débit gratuite et surveillance 24h/24 pour un séjour serein et connecté.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="images/service6.jpg" alt="Spa et bien-être">
+        </div>
+        <h3>Spa & Bien-être</h3>
+        <p>Détendez-vous grâce à nos massages, sauna et soins traditionnels africains.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <h2 class="section-title">Ils ont adoré leur séjour</h2>
+    <p class="section-subtitle">
+      Nos clients venus de tout le Cameroun et d'ailleurs partagent leur expérience à l'Hôtel Dschang Paradise.
+    </p>
+
+    <div class="testimonials-grid">
+
+      <!-- Témoignage 1 -->
+      <div class="testimonial-card" data-aos="fade-up">
+        <div class="testimonial-left">
+          <img src="images/client1.jfif" alt="Photo client 1">
+          <span class="badge">Entrepreneur</span>
+        </div>
+        <div class="testimonial-right">
+          <h3>Arnaud M.</h3>
+          <p class="client-location">Douala, Cameroun</p>
+          <p class="client-comment">
+            “Le service était impeccable, le personnel souriant et la vue sur les montagnes de Dschang est à couper le souffle.”
+          </p>
+        </div>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="testimonial-left">
+          <img src="images/client2.jfif" alt="Photo client 2">
+          <span class="badge">Étudiante</span>
+        </div>
+        <div class="testimonial-right">
+          <h3>Carine T.</h3>
+          <p class="client-location">Yaoundé, Cameroun</p>
+          <p class="client-comment">
+            “J’ai adoré la piscine et le spa ! L’ambiance est calme et reposante, parfaite pour se ressourcer.”
+          </p>
+        </div>
+      </div>
+
+      <!-- Témoignage 3 -->
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="testimonial-left">
+          <img src="images/client3.jfif" alt="Photo client 3">
+          <span class="badge">Touriste</span>
+        </div>
+        <div class="testimonial-right">
+          <h3>Marc L.</h3>
+          <p class="client-location">Paris, France</p>
+          <p class="client-comment">
+            “Un coin de paradis au cœur de Dschang. L’accueil chaleureux et le confort des chambres m’ont conquis.”
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="why-us" id="why-us">
+  <div class="container why-inner">
+
+    <!-- Colonne gauche : texte -->
+    <div class="why-text" data-aos="fade-right">
+      <h2 class="section-title">Pourquoi choisir <span>Hôtel Prestige Dschang</span> ?</h2>
+      <p class="section-desc">
+        Situé au cœur de Dschang, notre hôtel vous offre le parfait équilibre entre confort, élégance et authenticité camerounaise.
+        Que vous soyez ici pour affaires, vacances ou détente, nous vous garantissons une expérience inoubliable.
+      </p>
+
+      <div class="why-features">
+        <div class="feature" data-aos="fade-up">
+          <i class="fa-solid fa-bed"></i>
+          <h3>Chambres confortables</h3>
+          <p>Des suites spacieuses et modernes avec vue panoramique sur les collines de Dschang.</p>
+        </div>
+        <div class="feature" data-aos="fade-up" data-aos-delay="100">
+          <i class="fa-solid fa-utensils"></i>
+          <h3>Restaurant gastronomique</h3>
+          <p>Une cuisine locale et internationale préparée par nos chefs passionnés.</p>
+        </div>
+        <div class="feature" data-aos="fade-up" data-aos-delay="200">
+          <i class="fa-solid fa-spa"></i>
+          <h3>Bien-être & Détente</h3>
+          <p>Profitez de notre spa, de la piscine et des espaces de relaxation avec service premium.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Colonne droite : image -->
+    <div class="why-image" data-aos="fade-left">
+      <div class="image-overlay"></div>
+      <img src="images/why-us-hotel.jpg" alt="Vue intérieure Hôtel Prestige Dschang">
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- SECTION À PROPOS DE NOUS -->
+<!-- ============================= -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-image" data-aos="fade-right">
+      <img src="images/about-hotel.jpg" alt="Vue de l'hôtel à Dschang">
+      <span class="badge">Depuis 2005</span>
+    </div>
+
+    <div class="about-content" data-aos="fade-left">
+      <h2>À propos de notre hôtel</h2>
+      <p>
+        Situé au cœur de <strong>Dschang</strong>, notre hôtel offre un cadre paisible et convivial 
+        pour vos séjours professionnels ou touristiques. Nos chambres modernes et notre équipe 
+        attentionnée garantissent un confort absolu à chaque visite.
+      </p>
+
+      <div class="about-cards">
+        <div class="card">
+          <i class="fa-solid fa-bed"></i>
+          <h3>Confort & Élégance</h3>
+          <p>Des chambres spacieuses avec tout le nécessaire pour un séjour agréable.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-wifi"></i>
+          <h3>Connexion rapide</h3>
+          <p>Internet haut débit gratuit pour rester connecté à tout moment.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-concierge-bell"></i>
+          <h3>Service 24h/24</h3>
+          <p>Notre équipe reste disponible à toute heure pour répondre à vos besoins.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- SECTION RESTAURANT & BAR -->
+<!-- ============================= -->
+<section class="restaurant" id="restaurant">
+  <div class="restaurant-overlay"></div>
+
+  <div class="restaurant-container">
+    <div class="restaurant-text" data-aos="fade-right">
+      <h2>Restaurant & Bar</h2>
+      <p>
+        Découvrez une cuisine inspirée des saveurs locales de <strong>Dschang</strong> et des plats 
+        internationaux raffinés, servis dans une atmosphère chaleureuse et détendue.
+      </p>
+
+      <div class="restaurant-menu">
+        <div class="menu-item">
+          <i class="fa-solid fa-utensils"></i>
+          <h3>Spécialités locales</h3>
+          <p>Ndolé, poisson braisé, plantains mûrs, et bien d’autres délices traditionnels.</p>
+        </div>
+
+        <div class="menu-item">
+          <i class="fa-solid fa-cocktail"></i>
+          <h3>Bar Lounge</h3>
+          <p>Sirotez nos cocktails exotiques tout en admirant la vue sur les collines de Dschang.</p>
+        </div>
+
+        <div class="menu-item">
+          <i class="fa-solid fa-bread-slice"></i>
+          <h3>Petit-déjeuner gourmet</h3>
+          <p>Buffet complet chaque matin avec produits frais et spécialités de la région.</p>
+        </div>
+      </div>
+
+      <a href="#" class="btn-primary">Voir le menu complet</a>
+    </div>
+
+    <div class="restaurant-image" data-aos="fade-left">
+      <img src="images/restaurant-hotel.jpg" alt="Restaurant et bar de l'hôtel à Dschang">
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- SECTION GALERIE PHOTO -->
+<!-- ============================= -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="gallery-header" data-aos="fade-up">
+      <h2>Galerie Photo</h2>
+      <p>Explorez l’univers de l’Hôtel Prestige Dschang à travers nos plus beaux clichés.</p>
+    </div>
+
+    <div class="gallery-grid" data-aos="fade-up">
+      <div class="gallery-item"><img src="images/gallery1.jpg" alt="Chambre de luxe à Dschang"></div>
+      <div class="gallery-item"><img src="images/gallery2.jpg" alt="Restaurant élégant de l’hôtel"></div>
+      <div class="gallery-item"><img src="images/gallery3.jpg" alt="Vue panoramique sur Dschang"></div>
+      <div class="gallery-item"><img src="images/gallery4.jpg" alt="Espace bar moderne et convivial"></div>
+      <div class="gallery-item"><img src="images/gallery5.jpg" alt="Piscine de l’hôtel Prestige Dschang"></div>
+      <div class="gallery-item"><img src="images/gallery6.jpg" alt="Hall d’entrée de l’hôtel"></div>
+    </div>
+  </div>
+</section>
+
+<section class="localisation" id="localisation">
+  <div class="container">
+    <h2 class="section-title">Notre Localisation</h2>
+    <p class="section-subtitle">
+      Situé au cœur de la ville, notre hôtel vous offre un accès rapide aux principaux sites touristiques et aux commodités locales.
+    </p>
+
+    <div class="map-container">
+      <!-- Google Maps intégration -->
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.835155580548!2d10.052038674983812!3d5.444999735191287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10611e59a35e31d1%3A0xf0e3cf3b3a7fba56!2sDschang%2C%20Cameroun!5e0!3m2!1sfr!2scm!4v1695216427301!5m2!1sfr!2scm" 
+        width="100%" 
+        height="400" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="location-details">
+      <div class="info">
+        <h3>📍 Adresse</h3>
+        <p>Quartier Totsi, Dschang, Cameroun</p>
+      </div>
+      <div class="info">
+        <h3>☎️ Contact</h3>
+        <p>+237 6 77 88 99 00</p>
+      </div>
+      <div class="info">
+        <h3>🕒 Heures d’ouverture</h3>
+        <p>24h/24 et 7j/7</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="offres" id="offres">
+  <div class="container">
+    <h2 class="section-title">Offres Spéciales</h2>
+    <p class="section-subtitle">
+      Profitez de nos offres exclusives pour rendre votre séjour encore plus agréable et économique.
+    </p>
+
+    <div class="offres-grid">
+      <!-- Carte 1 -->
+      <div class="offre-card">
+        <div class="offre-img">
+          <img src="images/weekend.jpg" alt="Offre Week-end Romantique">
+        </div>
+        <div class="offre-content">
+          <h3>Week-end Romantique 💕</h3>
+          <p>Séjour pour deux personnes avec dîner, petit déjeuner inclus et bouteille de vin offerte.</p>
+          <span class="price">À partir de 65 000 FCFA</span>
+          <a href="#" class="btn-offre">Réserver maintenant</a>
+        </div>
+      </div>
+
+      <!-- Carte 2 -->
+      <div class="offre-card">
+        <div class="offre-img">
+          <img src="images/famille.jpg" alt="Séjour en famille">
+        </div>
+        <div class="offre-content">
+          <h3>Séjour Famille 👨‍👩‍👧‍👦</h3>
+          <p>3 nuits au prix de 2 ! Profitez de notre suite familiale avec accès gratuit à la piscine.</p>
+          <span class="price">À partir de 90 000 FCFA</span>
+          <a href="#" class="btn-offre">Je profite</a>
+        </div>
+      </div>
+
+      <!-- Carte 3 -->
+      <div class="offre-card">
+        <div class="offre-img">
+          <img src="images/business.jpg" alt="Business Package">
+        </div>
+        <div class="offre-content">
+          <h3>Business Package 💼</h3>
+          <p>Chambre premium, petit déjeuner buffet, salle de réunion gratuite pour vos rendez-vous d’affaires.</p>
+          <span class="price">À partir de 75 000 FCFA</span>
+          <a href="#" class="btn-offre">En savoir plus</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-header">
+      <h2 class="section-title">Contactez-nous</h2>
+      <p class="section-subtitle">
+        Une question, une réservation ou une demande spéciale ?  
+        Notre équipe vous répond rapidement !
+      </p>
+    </div>
+
+    <div class="contact-content">
+      <!-- Formulaire -->
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Nom complet</label>
+          <input type="text" id="name" name="name" placeholder="Entrez votre nom" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Écrivez votre message ici..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Envoyer le message</button>
+
+        <p id="form-status" class="form-status"></p>
+      </form>
+
+      <!-- Carte -->
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps?q=Dschang%2C%20Cameroun&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="site-footer" id="footer">
+  <div class="footer-container">
+    <!-- Bloc 1 : Logo + Description -->
+    <div class="footer-col">
+      <a href="#" class="footer-logo">
+        <span class="logo-mark">HP</span> Hôtel<strong>Prestige</strong>
+      </a>
+      <p class="footer-desc">
+        Situé au cœur de <strong>Dschang</strong>, notre hôtel vous offre un séjour alliant 
+        confort, hospitalité camerounaise et élégance moderne.  
+        Découvrez le prestige à la camerounaise 🇨🇲.
+      </p>
+    </div>
+
+    <!-- Bloc 2 : Liens rapides -->
+    <div class="footer-col">
+      <h3>Liens rapides</h3>
+      <ul class="footer-links">
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#chambres">Chambres</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#restaurant">Restaurant & Bar</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Bloc 3 : Contact & Réseaux -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <ul class="footer-contact">
+        <li><i class="fa-solid fa-location-dot"></i> Dschang, Cameroun</li>
+        <li><i class="fa-solid fa-phone"></i> +237 6 70 00 00 00</li>
+        <li><i class="fa-solid fa-envelope"></i> contact@hotelprestige.cm</li>
+      </ul>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Bloc 4 : Newsletter -->
+    <div class="footer-col">
+      <h3>Abonnez-vous</h3>
+      <p>Recevez nos offres spéciales et bons plans directement dans votre boîte mail.</p>
+      <form class="footer-newsletter" id="newsletterForm">
+        <input type="email" placeholder="Votre email" required>
+        <button type="submit" aria-label="S'abonner à la newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+      <p id="newsletter-status" class="newsletter-status"></p>
+    </div>
+  </div>
+
+  <!-- Bas de page -->
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> HôtelPrestige Dschang — Tous droits réservés.</p>
+    <p>Design by <strong>Doval</strong> ✨</p>
+  </div>
+</footer>
+<!-- ====== END FOOTER ====== -->
+</body>
+</html>
