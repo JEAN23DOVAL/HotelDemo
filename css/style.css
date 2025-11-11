@@ -257,12 +257,6 @@
   /* animation: heroZoom 20s ease-in-out infinite alternate; */
 }
 
-/* zoom effect background */
-/* @keyframes heroZoom {
-  from { transform: scale(1); }
-  to { transform: scale(1.05); }
-} */
-
 /* overlay pour foncer un peu l'image */
 .hero-overlay {
   position: absolute;
@@ -639,10 +633,6 @@
 
 /* Responsive mobile first */
 @media (max-width: 768px) {
-/*   .testimonials-grid{
-    display: flex;
-    flex-direction: column;
-  } */
 
   .testimonial-card {
     flex-direction: column;
@@ -906,7 +896,6 @@
 
 .restaurant {
   position: relative;
-  background-image: url('assets/img/restaurant-bg.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
